@@ -1,4 +1,4 @@
-### git commands for daily usage
+## git commands for daily usage
 
 <table><tr bgcolor="#FFFFFF"><th align="left">git clone </th><th>copy a git repository</th><th>
 
@@ -14,7 +14,7 @@ git reset --hard
 
 git log --all --pretty=format:"%h %cd %s (%an)" --since='7 days ago'
 
-##Branches
+###Branches
 git checkout -b vomikan_dev
 
 git checkout -b vomikan_dev origin/vomikan_dev
