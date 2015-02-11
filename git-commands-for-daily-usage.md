@@ -25,3 +25,15 @@ git branch -D vomikan_dev
 
 git push origin --delete vomikan_dev
 
+###Submodule update:
+cd ChartNew.js
+git checkout master
+git pull origin master
+Now go back to the main project, stage the submodule and commit that:
+
+cd ..
+git add ChartNew.js
+git commit -m "Updating the submodule 'ChartNew.js' to the latest version"
+Now push your new version of the main project:
+
+git push origin master
