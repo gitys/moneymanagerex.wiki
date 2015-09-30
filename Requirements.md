@@ -10,4 +10,4 @@ Feature I would like to have and will hopefully develop:
 1. 
 
 # Categories
-1.
+1. Depth is limited to 2
