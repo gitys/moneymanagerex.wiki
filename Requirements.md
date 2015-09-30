@@ -1,4 +1,4 @@
-Feature I would like to have and will hopefully develop:
+Idea for features I think I would want:
 
 # Import
 1. Template name
