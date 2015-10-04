@@ -21,4 +21,8 @@ Idea for features I think I would want:
 # Check books
 1. Find check number transaction in bank account.
 1. Distinguish between pay date and deposit date.
-1. Check report by ID including checks not deposited and missing check IDs. 
+1. Check report by ID including checks not deposited and missing check IDs.
+
+# Language Support
+1. Right to left
+1. Translate more strings. 
