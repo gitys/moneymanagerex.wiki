@@ -7,4 +7,5 @@
 1. Remove limit of 10 line on import in preview table.
 1. Remove bold font
 1. Set max rows in preview to 20.
-1. Modified resizer proportions to prefer 
+1. Modified resizer proportions to prefer.
+1. Make log file read only.
